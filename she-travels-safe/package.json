@@ -1,0 +1,35 @@
+{
+  "name": "she-travels-safe",
+  "version": "1.0.0",
+  "description": "Solo female travel safety rater — powered by Claude AI",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently \"nodemon server.js\" \"npm run dev:client\"",
+    "dev:client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm install && npm run build",
+    "dev:server": "nodemon server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "nodemon": "^3.1.4"
+  },
+  "keywords": [
+    "travel",
+    "safety",
+    "solo-female-travel",
+    "ai",
+    "react"
+  ],
+  "license": "MIT"
+}
